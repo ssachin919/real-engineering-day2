@@ -1,0 +1,52 @@
+Bad question:
+
+Make this better
+Fix my code.
+
+
+Better question:
+
+Improve only the styling of this page. Do not change the HTML structure or JavaScript logic. Explain each CSS change before applying it.
+The button click is not showing the message. Check index.html and script.js. Explain the possible issue first, then suggest the smallest fix.
+
+
+
+
+# Common Mistakes
+- blindly accepting code
+- asking vague questions
+- not checking file changes
+- not running the project after changes
+- copying errors without context
+
+
+
+# Simple formula:
+    Context + Goal + Constraint + Ask
+
+Example:
+Context: I have a basic HTML, CSS, and JS project.
+Goal: I want to show a message when the user clicks the button.
+Constraint: Keep the code beginner-friendly and do not add any library.
+Ask: Explain the changes before giving the final code.
+
+I am learning JavaScript events. 
+In this project, explain how the button click works.
+Do not rewrite the code.
+Just explain the flow from HTML to JavaScript.
+
+# Daily Task
+
+1. Create the same project folder on your laptop.
+2. The folder name should be:
+    real-engineering-day2
+3. Create these four files:
+    - README.md
+    - index.html
+    - style.css
+    - script.js
+4. Then ask Cursor these three questions:
+- Explain this codebase like I am a beginner.
+- Suggest 3 improvements, but do not edit files yet.
+- Explain how the button click works from HTML to JavaScript.
+5. After this, make only one small improvement.
